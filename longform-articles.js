@@ -71,7 +71,7 @@
     ]);
 
     reader.insertBefore(article, reader.querySelector(".topic-next-nav") || null);
-    let wordCount = (article.innerText.trim().match(/\\S+/g) || []).length;
+    let wordCount = (article.innerText.trim().match(/\S+/g) || []).length;
     const extensions = [
         "When you revisit this topic, change the example rather than repeating the same answer. A different context tests whether you understand the underlying rule or only remember the first scenario. Keep the conditions visible, describe the expected behavior, and look for evidence that could disprove your initial explanation.",
         "Good notes are brief enough to use and detailed enough to repeat. Include the question, relevant conditions, the steps taken, and the observed result. Leave out credentials and unrelated personal information. A reader should be able to distinguish what you saw from what you inferred and know what remains to be checked.",
@@ -82,7 +82,7 @@
         const paragraph = document.createElement("p");
         paragraph.textContent = extensions[extensionIndex % extensions.length];
         article.appendChild(paragraph);
-        wordCount = (article.innerText.trim().match(/\\S+/g) || []).length;
+        wordCount = (article.innerText.trim().match(/\S+/g) || []).length;
         extensionIndex += 1;
     }
 
