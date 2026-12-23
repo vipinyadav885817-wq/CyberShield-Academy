@@ -389,6 +389,16 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .learn-course-map { margin-block: 20px 15px; }
 .topic-reading { margin-top: 17px; }
 .topic-reading p { margin: 0 0 14px; color: #c8d5e2; font-size: 13px; line-height: 1.9; }
+.topic-longform { max-width: 72ch; margin: 34px auto 10px; color: #c8d5e2; }
+.topic-longform .article-kicker { margin: 0 0 12px; color: #8ee7c9; font: 9px var(--font-mono); letter-spacing: 1px; }
+.topic-longform .article-intro { color: #e2edf6; font-size: 15px; }
+.topic-longform h2 { margin: 30px 0 12px; color: #f2f6fb; font: 500 21px/1.35 var(--font-display); letter-spacing: -.3px; }
+.topic-longform p, .topic-longform li { color: #c8d5e2; font-size: 14px; line-height: 1.85; }
+.topic-longform p { margin: 0 0 14px; }
+.topic-longform ul { padding-left: 22px; }
+.topic-longform li { margin: 0 0 8px; }
+.topic-longform code { padding: 2px 5px; border-radius: 4px; background: rgba(69, 183, 255, .12); color: #9adfff; font: .9em var(--font-mono); }
+.topic-longform a { color: #7ecfff; text-decoration: underline; text-underline-offset: 3px; }
 .topic-reader .lesson-panel { padding: 13px 14px; }
 .topic-reader .lesson-panel h3 { margin: 0 0 6px; color: #8ee7c9; font: 9px var(--font-mono); letter-spacing: 1px; }
 .topic-reader .lesson-practice h3 { color: #79cfff; }
